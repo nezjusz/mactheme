@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=X-GNOME-Metatheme
+Name=mactheme
+Comment=macOS window borders and buttons only, based on WhiteSur
+
+[X-GNOME-Metatheme]
+GtkTheme=mactheme

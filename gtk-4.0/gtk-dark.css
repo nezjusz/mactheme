@@ -1,0 +1,3 @@
+/* GNOME's default look, plus our window borders and buttons */
+@import url("resource:///org/gtk/libgtk/theme/Default/Default-dark.css");
+@import url("window-dark.css");

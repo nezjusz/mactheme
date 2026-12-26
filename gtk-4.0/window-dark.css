@@ -1,0 +1,99 @@
+/* ---- Window borders ---- */
+
+window.csd:not(.tiled):not(.tiled-top):not(.tiled-left):not(.tiled-right):not(.tiled-bottom):not(.maximized):not(.fullscreen):not(.solid-csd) {
+  border-radius: 12px;
+  outline: 1px solid rgba(255, 255, 255, 0.1);
+  outline-offset: -1px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2),
+              0 7px 12px rgba(0, 0, 0, 0.2),
+              0 12px 20px rgba(0, 0, 0, 0.2),
+              0 0 0 2px rgba(0, 0, 0, 0.1), 0 0 0 1px rgba(0, 0, 0, 0.75);
+}
+
+window.csd:not(.tiled):not(.tiled-top):not(.tiled-left):not(.tiled-right):not(.tiled-bottom):not(.maximized):not(.fullscreen):not(.solid-csd):backdrop {
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15),
+              0 7px 12px rgba(0, 0, 0, 0.15),
+              0 12px 20px rgba(0, 0, 0, 0),
+              0 0 0 2px rgba(0, 0, 0, 0.1), 0 0 0 1px rgba(0, 0, 0, 0.75);
+}
+
+/* ---- Window buttons ---- */
+
+windowcontrols:not(.none) > button:not(.none).close,
+windowcontrols:not(.none) > button:not(.none).close:hover,
+windowcontrols:not(.none) > button:not(.none).close:focus,
+windowcontrols:not(.none) > button:not(.none).close:active,
+windowcontrols:not(.none) > button:not(.none).close:backdrop,
+windowcontrols:not(.none) > button:not(.none).minimize,
+windowcontrols:not(.none) > button:not(.none).minimize:hover,
+windowcontrols:not(.none) > button:not(.none).minimize:focus,
+windowcontrols:not(.none) > button:not(.none).minimize:active,
+windowcontrols:not(.none) > button:not(.none).minimize:backdrop,
+windowcontrols:not(.none) > button:not(.none).maximize,
+windowcontrols:not(.none) > button:not(.none).maximize:hover,
+windowcontrols:not(.none) > button:not(.none).maximize:focus,
+windowcontrols:not(.none) > button:not(.none).maximize:active,
+windowcontrols:not(.none) > button:not(.none).maximize:backdrop {
+  min-width: 16px;
+  min-height: 16px;
+  margin: 0 0;
+  padding: 0;
+  border: none;
+  box-shadow: none;
+  outline: none;
+  opacity: 1;
+  color: transparent;
+  background-color: transparent;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 16px 16px;
+  -gtk-icon-shadow: none;
+}
+
+windowcontrols { border-spacing: 6px; }
+
+/* Space between the buttons and the window edge */
+windowcontrols:not(.empty) { padding: 0 13px; }
+
+windowcontrols:not(.none) > button:not(.none).close > image,
+windowcontrols:not(.none) > button:not(.none).minimize > image,
+windowcontrols:not(.none) > button:not(.none).maximize > image {
+  padding: 0;
+  margin: 0;
+  color: transparent;
+  min-width: 16px;
+  min-height: 16px;
+  background: none;
+  box-shadow: none;
+}
+
+windowcontrols:not(.none) > button:not(.none).close { background-image: -gtk-scaled(url('windows-assets/titlebutton-close-dark.png'), url('windows-assets/titlebutton-close-dark@2.png')); }
+windowcontrols:not(.none) > button:not(.none).close:hover { background-image: -gtk-scaled(url('windows-assets/titlebutton-close-hover-dark.png'), url('windows-assets/titlebutton-close-hover-dark@2.png')); }
+windowcontrols:not(.none) > button:not(.none).close:active { background-image: -gtk-scaled(url('windows-assets/titlebutton-close-active-dark.png'), url('windows-assets/titlebutton-close-active-dark@2.png')); }
+windowcontrols:not(.none) > button:not(.none).close:backdrop { background-image: -gtk-scaled(url('windows-assets/titlebutton-close-backdrop-dark.png'), url('windows-assets/titlebutton-close-backdrop-dark@2.png')); }
+windowcontrols:not(.none) > button:not(.none).close:backdrop:hover { background-image: -gtk-scaled(url('windows-assets/titlebutton-close-backdrop-hover-dark.png'), url('windows-assets/titlebutton-close-backdrop-hover-dark@2.png')); }
+windowcontrols:not(.none) > button:not(.none).minimize { background-image: -gtk-scaled(url('windows-assets/titlebutton-minimize-dark.png'), url('windows-assets/titlebutton-minimize-dark@2.png')); }
+windowcontrols:not(.none) > button:not(.none).minimize:hover { background-image: -gtk-scaled(url('windows-assets/titlebutton-minimize-hover-dark.png'), url('windows-assets/titlebutton-minimize-hover-dark@2.png')); }
+windowcontrols:not(.none) > button:not(.none).minimize:active { background-image: -gtk-scaled(url('windows-assets/titlebutton-minimize-active-dark.png'), url('windows-assets/titlebutton-minimize-active-dark@2.png')); }
+windowcontrols:not(.none) > button:not(.none).minimize:backdrop { background-image: -gtk-scaled(url('windows-assets/titlebutton-minimize-backdrop-dark.png'), url('windows-assets/titlebutton-minimize-backdrop-dark@2.png')); }
+windowcontrols:not(.none) > button:not(.none).minimize:backdrop:hover { background-image: -gtk-scaled(url('windows-assets/titlebutton-minimize-backdrop-hover-dark.png'), url('windows-assets/titlebutton-minimize-backdrop-hover-dark@2.png')); }
+windowcontrols:not(.none) > button:not(.none).maximize { background-image: -gtk-scaled(url('windows-assets/titlebutton-maximize-dark.png'), url('windows-assets/titlebutton-maximize-dark@2.png')); }
+windowcontrols:not(.none) > button:not(.none).maximize:hover { background-image: -gtk-scaled(url('windows-assets/titlebutton-maximize-hover-dark.png'), url('windows-assets/titlebutton-maximize-hover-dark@2.png')); }
+windowcontrols:not(.none) > button:not(.none).maximize:active { background-image: -gtk-scaled(url('windows-assets/titlebutton-maximize-active-dark.png'), url('windows-assets/titlebutton-maximize-active-dark@2.png')); }
+windowcontrols:not(.none) > button:not(.none).maximize:backdrop { background-image: -gtk-scaled(url('windows-assets/titlebutton-maximize-backdrop-dark.png'), url('windows-assets/titlebutton-maximize-backdrop-dark@2.png')); }
+windowcontrols:not(.none) > button:not(.none).maximize:backdrop:hover { background-image: -gtk-scaled(url('windows-assets/titlebutton-maximize-backdrop-hover-dark.png'), url('windows-assets/titlebutton-maximize-backdrop-hover-dark@2.png')); }
+
+/* Maximized windows show the restore button */
+.maximized windowcontrols:not(.none) > button:not(.none).maximize,
+.fullscreen windowcontrols:not(.none) > button:not(.none).maximize { background-image: -gtk-scaled(url('windows-assets/titlebutton-restore-dark.png'), url('windows-assets/titlebutton-restore-dark@2.png')); }
+.maximized windowcontrols:not(.none) > button:not(.none).maximize:hover,
+.fullscreen windowcontrols:not(.none) > button:not(.none).maximize:hover { background-image: -gtk-scaled(url('windows-assets/titlebutton-restore-hover-dark.png'), url('windows-assets/titlebutton-restore-hover-dark@2.png')); }
+.maximized windowcontrols:not(.none) > button:not(.none).maximize:active,
+.fullscreen windowcontrols:not(.none) > button:not(.none).maximize:active { background-image: -gtk-scaled(url('windows-assets/titlebutton-restore-active-dark.png'), url('windows-assets/titlebutton-restore-active-dark@2.png')); }
+.maximized windowcontrols:not(.none) > button:not(.none).maximize:backdrop,
+.fullscreen windowcontrols:not(.none) > button:not(.none).maximize:backdrop { background-image: -gtk-scaled(url('windows-assets/titlebutton-restore-backdrop-dark.png'), url('windows-assets/titlebutton-restore-backdrop-dark@2.png')); }
+.maximized windowcontrols:not(.none) > button:not(.none).maximize:backdrop:hover,
+.fullscreen windowcontrols:not(.none) > button:not(.none).maximize:backdrop:hover { background-image: -gtk-scaled(url('windows-assets/titlebutton-restore-backdrop-hover-dark.png'), url('windows-assets/titlebutton-restore-backdrop-hover-dark@2.png')); }
+
+/* Chrome: space between the buttons and the window edge */
+window.background.chromium headerbar.titlebar { padding: 0 14px; }
