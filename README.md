@@ -4,6 +4,8 @@
 
 **macOS-style window borders and buttons for GNOME. Nothing else.**
 
+Based on [**WhiteSur**](https://github.com/vinceliuice/WhiteSur-gtk-theme) by [vinceliuice](https://github.com/vinceliuice)
+
 ![GTK 3](https://img.shields.io/badge/GTK-3-4a86cf?style=flat-square)
 ![GTK 4](https://img.shields.io/badge/GTK-4-4a86cf?style=flat-square)
 ![Plain CSS](https://img.shields.io/badge/plain-CSS-28d33f?style=flat-square)
@@ -87,6 +89,12 @@ Then remove the `@import` line from `~/.config/gtk-4.0/gtk.css`.
 
 ## Credits
 
-Based on [WhiteSur](https://github.com/vinceliuice/WhiteSur-gtk-theme) by [vinceliuice](https://github.com/vinceliuice) and contributors. The button images, colors and shadows are theirs. Released under the same [MIT license](COPYING).
+All of the design work comes from **[WhiteSur](https://github.com/vinceliuice/WhiteSur-gtk-theme)** by **[vinceliuice](https://github.com/vinceliuice)** and its contributors. The button images are theirs, unchanged, and the colors, shadows and corner rounding come from their source. mactheme only cuts it down to the window borders and buttons.
+
+If you want the complete macOS look, use WhiteSur itself, and consider giving it a star.
+
+## License
+
+[MIT](COPYING), the same as WhiteSur, with the original copyright notice kept.
 
 Not affiliated with Apple.
