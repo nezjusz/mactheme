@@ -84,3 +84,6 @@ headerbar button.titlebutton.maximize:backdrop:hover { background-image: -gtk-sc
 
 /* Chrome: space between the buttons and the window edge */
 window.background.chromium headerbar.titlebar { padding: 0 14px; }
+
+/* Chrome web apps: keep the app icon away from the last button (buttons on the left) */
+window.background.chromium headerbar.titlebar button.maximize { margin-right: 8px; }

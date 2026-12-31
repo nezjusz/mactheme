@@ -65,7 +65,8 @@ Edit `window.css` (light) or `window-dark.css` (dark), then reopen the app.
 |---|---|
 | Gap beside the buttons, newer apps | `padding: 0 13px` in `gtk-4.0/` |
 | Gap beside the buttons, GTK 3 apps | `padding: 0 7px` in `gtk-3.0/` |
-| Gap beside the buttons, Chrome | `padding: 0 14px` on the last line |
+| Gap beside the buttons, Chrome | `padding: 0 14px` near the end of the file |
+| Gap before the app icon, Chrome web apps | `margin-right: 8px` on the last line |
 | Corner rounding | `border-radius: 12px` |
 | Button images | `windows-assets/` |
 
